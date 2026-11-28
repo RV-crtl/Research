@@ -1,0 +1,57 @@
+{
+  "pooled": {
+    "in_model": {
+      "disk_radius": {
+        "useful": 712,
+        "violations": 0,
+        "median": 0.024381878947227098,
+        "maxErrorRatio": 0.43958002517398903
+      },
+      "structured_per_case": {
+        "useful": 1149,
+        "violations": 0,
+        "median": 0.009388680726468014,
+        "maxErrorRatio": 0.6066860122637008
+      },
+      "structured_global": {
+        "useful": 1033,
+        "violations": 0,
+        "median": 0.010326974781859975,
+        "maxErrorRatio": 0.5602863527335644
+      },
+      "stress_inflated_global": {
+        "useful": 1033,
+        "violations": 0,
+        "median": 0.010326974781859975,
+        "maxErrorRatio": 0.5602863527335644
+      }
+    },
+    "transient_stress": {
+      "disk_radius": {
+        "useful": 184,
+        "violations": 247,
+        "median": 0.02309899418759397,
+        "maxErrorRatio": 38.36066487525564
+      },
+      "structured_per_case": {
+        "useful": 284,
+        "violations": 289,
+        "median": 0.009477798088494279,
+        "maxErrorRatio": 44.38094730852027
+      },
+      "structured_global": {
+        "useful": 259,
+        "violations": 283,
+        "median": 0.010873439167932143,
+        "maxErrorRatio": 41.78747195306446
+      },
+      "stress_inflated_global": {
+        "useful": 0,
+        "violations": 0,
+        "median": 0.11676146516886121,
+        "maxErrorRatio": 0.8568807640159071
+      }
+    }
+  },
+  "independentCheck": 8.912141857830846e-16
+}
