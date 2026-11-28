@@ -1,0 +1,13 @@
+# Targeted prior-art update — 29 November 2026
+
+- Automated Selection of Test Frequencies for Fault Diagnosis in Analog Electronic Circuits (2005), https://alippi.faculty.polimi.it/articoli/01433174.pdf — electrical test-frequency selection and voltage/current dictionary features.
+- A nullor approach to computer-aided analogue circuit diagnosis (2012), https://www.tandfonline.com/doi/full/10.1080/17415977.2011.653563 — node voltages and supply current in circuit diagnosis.
+- Entropy Based Test Point Evaluation and Selection Method for Analog Circuit Fault Diagnosis (2014), https://onlinelibrary.wiley.com/doi/10.1155/2014/259430 — dependence between measurements and test selection.
+- Scott et al., Input design for guaranteed fault diagnosis using zonotopes (2014), https://web.mit.edu/braatzgroup/input_design_for_guaranteed_fault_diagnosis_using_zonotopes.pdf — bounded uncertainty and separating fault scenarios.
+- A Systematic Method for Arranging Diagnostic Tests in Linear Analog DC and AC Circuits (2017), https://link.springer.com/article/10.1007/s10836-017-5650-4 — excitation and test configuration design.
+- Set-based guaranteed active fault diagnosis for LPV systems with unknown bounded uncertainties (2021), https://www.sciencedirect.com/science/article/pii/S0005109821001229 — guaranteed diagnosis under uncertainty.
+- Optimal input design for guaranteed fault diagnosis of nonlinear systems: An active deep learning approach (2024), https://www.sciencedirect.com/science/article/pii/S0967066124002776 — modern guaranteed discrimination.
+- Challenges in Fault Diagnosis of Nonlinear Circuits (2025), https://www.mdpi.com/2079-9292/14/22/4427 — recent review of testability and test design.
+- Robust Optimal Design of Experiments for Model Discrimination (2013), https://pmc.ncbi.nlm.nih.gov/articles/PMC3563641/ — maximin discrimination under parameter uncertainty.
+
+This is a targeted search-level assessment, not a systematic full-text novelty review. Stage 3 literature notes remain applicable. The above methods undermine broad novelty claims. No claim that CircuitCert is first to use set separation, voltage/current diversity, optimal test selection or polynomial enclosures. IEEE TIM scope: https://ieee-ims.org/publication/ieee-tim; IOP MST fee policy https://publishingsupport.iopscience.iop.org/journals/measurement-science-and-technology/about-measurement-science-technology/ (subscription route free). TIM author and metric pages returned 403 on full opening, current exact IF and page allowances not confirmed. Do not submit until originality and experimental evidence are established.

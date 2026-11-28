@@ -1,0 +1,1 @@
+Independent exact rational ABCD matrix multiplication: 1440 enclosure checks passed (both methods).

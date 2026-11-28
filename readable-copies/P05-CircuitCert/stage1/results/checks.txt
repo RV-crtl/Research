@@ -1,0 +1,4 @@
+Max nodal vs polynomial discrepancy: 8.3266726846886741e-16
+Design ranks: {'unloaded': 2, 'fixed_load': 3, 'switched_load': 4}
+Unloaded ambiguity max difference: 0
+Loaded separation max difference: 0.03029903133949725

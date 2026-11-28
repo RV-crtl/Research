@@ -1,6 +1,6 @@
 # Independent electrical engineering research
 
-Unpublished exploratory research; not peer reviewed. All results currently archived are numerical simulations, not physical measurements. No claim of established novelty or publication readiness is made.
+Unpublished exploratory research; not peer reviewed. All results archived are numerical simulations, not physical measurements. No claim of established novelty or publication readiness is made.
 
 | Project | Status |
 |---|---|
@@ -9,6 +9,5 @@ Unpublished exploratory research; not peer reviewed. All results currently archi
 | P05 CircuitCert (stages 1–4) | Hold: conventional mixed-port designs outperformed robust selector |
 | P01, P02, P06 | Proposed/reserve; no completed experimental package |
 
-This repository preserves both positive and negative findings. Stage-specific research notes identify limitations and pending work. External SPICE validation and physical experiments remain outstanding. No open-source license has been selected.
-
-Archive import in progress: individual accessible research files will be committed separately. The complete original ZIP and checksum manifest remain the canonical local backup until all bytes have been uploaded and verified.
+## Archive status
+The `readable-copies/` directory contains retrieved research notes, code and result summaries, not byte-verified originals. CSV retrieval can alter numeric precision, add columns, or truncate tables. These copies are for inspection, not authoritative reproduction. The original 281-file ZIP bundle and SHA-256 manifest remain the canonical backup until uploaded separately. Some source dependencies, raw datasets, figures and original archives are not present here. No open-source license has been selected. See `IMPORT_MANIFEST.json` for imported paths and omissions.

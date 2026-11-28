@@ -1,0 +1,7 @@
+Exact rational measurement inequalities checked: 1320
+Verified compatible parameter vectors: 85
+Maximum normalized witness residual: 0.979628339888
+Max nodal-vs-Cramer discrepancy: 8.45520665245e-16
+In-model voltage-only cases with multiple verified hypotheses: 6
+Multi-affine interpolation tests: 240
+Maximum absolute interpolation discrepancy: 2.4932356353e-14

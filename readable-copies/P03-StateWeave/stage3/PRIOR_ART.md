@@ -1,0 +1,12 @@
+# Stage 3 closest prior art and novelty gate
+
+- Välimäki & Laakso (1998), *Suppression of Transients in Time-Varying Recursive Filters for Audio Signals*, ICASSP: https://www.academia.edu/97507123/Suppression_of_transients_in_time_varying_recursive_filters_for_audio_signals . Public text explicitly discusses unknown future coefficient sets and finite-history reconstruction, eq. 15. Stage 3 implements its truncated-state estimate via retrospective replay; not the advance-time implementation.
+- Välimäki & Laakso (1998), IEEE TSP 46(12), 3408–3414: https://research.aalto.fi/en/publications/suppression-of-transients-in-variable-recursive-digital-filters-w/ . Related journal paper, not fully reproduced.
+- Laakso & Välimäki (1999), Energy-based effective length of the impulse response of a recursive filter: https://doi.org/10.1109/19.755042 . History-length estimation already established.
+- Casini, Garulli, Vicino (2003), worst-case approximation of feasible system sets via orthonormal basis functions: https://usiena-air.unisi.it/handle/11365/21924 . Pole selection for families; full text not verified in this stage.
+- Hespanha, Santesso, Stewart (2007), optimal controller initialization: https://web.ece.ucsb.edu/~hespanha/published/CDC07_1431_FI.pdf . Feedback controller performance/stability; different objective, related state reset theory. Full text not independently audited here.
+- Pour Safaei et al. (2012), on controller initialization in multivariable switching systems: https://www.sciencedirect.com/science/article/abs/pii/S0005109812004542 . Abstract/accessible text only; full publisher access blocked.
+- Foucart & Liao (2024), radius of information: https://arxiv.org/abs/2401.11112 . Optimal recovery with constrained data; exact projection over a Hilbert ball is classical. Publisher full text blocked in this session.
+- Time-varying Gramian based model reduction for linear switched systems (2020): https://www.sciencedirect.com/science/article/pii/S2405896320321765 . Related correlation/Gramian machinery.
+
+Decision: mathematical combination is potentially differentiated but a much simpler hybrid baseline beats the event-log method on the tested domain. Do not claim originality, publication readiness or competitive performance. The closest full-text review is incomplete. A future paper would need a different, well-justified objective (e.g. rigorous certifiable reconstruction under a genuinely restrictive observation model) and a demonstrated advantage, not merely a change of title or weaker baselines.

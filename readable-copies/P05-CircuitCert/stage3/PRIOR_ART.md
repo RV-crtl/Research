@@ -1,0 +1,13 @@
+# Stage 3 targeted literature audit (29 November 2026 cutoff)
+
+- Multifrequency Test and Diagnosis of Analog Circuits Using Constraint Programming and Interval Arithmetic (2003): https://fileadmin.cs.lth.se/esd/doc/anaDDECS03.pdf — established interval constraints over AC measurements.
+- Model (In)validation and Fault Detection for Systems with Polynomial State-Space Models (2016): https://web.eecs.umich.edu/~necmiye/pubs/HarirchiLO_acc16.pdf — polynomial model invalidation and moment relaxations.
+- Multiple-fault Diagnosis of Analog Circuit with Fault Tolerance: https://eurekamag.com/research/106/109/106109047.php — limited-terminal LP feasibility and multiple faults.
+- Linear Optimization of Polynomial Rational Functions: Applications for Positivity Analysis (2020): https://www.mdpi.com/2227-7390/8/2/283 — established Bernstein positivity and rational bounds; full text inspected.
+- Soft fault diagnosis in linear circuits: Test selection and non-iterative identification procedure (2023): https://www.sciencedirect.com/science/article/pii/S0263224123006255 — MNA-based noniterative identification with tolerance intervals; full text blocked.
+- Set-based fault diagnosis for uncertain nonlinear systems (2024): https://www.sciencedirect.com/science/article/pii/S0098135423003496 — established exclusion through nonconvex feasibility.
+- Diagnosis of Analog Circuits: The Problem of Ambiguity of Test Equation Solutions (2024): https://www.mdpi.com/2079-9292/13/4/684 — deflation and numerical/physical tests, multiple solutions; full text inspected.
+- A Hybrid Fault Diagnosis Framework Based on Test Stimulus Optimization and MPCNN for Analog Circuits (2025): https://ieeexplore.ieee.org/abstract/document/11080403 — recent stimulus design and diagnosis.
+- Gradient-free method for multiple soft-fault diagnosis in linear analog circuits (15 Sep 2026): https://www.nature.com/articles/s41598-026-71497-z — deflation/Nelder–Mead, alternative component sets. Full text blocked; abstract/search metadata only.
+
+Candidate gap: an electrical measurement architecture using termination and port-observation diversity, shared-calibration determinant residuals, verified exclusions and independently checked compatible witnesses. Known-load, nodal, determinant, multi-affine interpolation, linear programming, global optimization and multi-fault diagnosis are established. Novelty of the combination has NOT been established; especially compare with earlier testability, network identification and interval-diagnosis research. A systematic full-text comparison and experimental metrology are required before manuscript approval.

@@ -1,0 +1,1 @@
+Exact rational true-parameter membership and forward-model error checks passed: 810 cases, 6480 complex observations. All true lifted vectors satisfy the constructed outer inequalities.

@@ -1,0 +1,1 @@
+Independent direct nodal checks: 63360; maximum absolute discrepancy 4.25211e-15; max normalized observed additive error 0.999995471; generated 64 SPICE decks; ngspice executable None

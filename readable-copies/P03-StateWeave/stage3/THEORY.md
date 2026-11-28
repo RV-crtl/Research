@@ -1,0 +1,19 @@
+# Mathematical notes: on-demand, bounded event-history reconstruction
+
+Let h_n[k]=lambda^(k/2) u[n-1-k], with 0<lambda<1 and zero-consistent initial conditions. Require rho(A),rho(F)<sqrt(lambda) for square-summable weighted kernels. Write K(A,B)=[B,A B/sqrt(lambda),...] and z=L h with L L^T=I. For any target t and mode i the stationary cross product P_ti solves P=A_t P A_i^T/lambda+B_t B_i^T. Let U be the actual active state operator, a=U h, and X_t=K_t U^T. After d samples in mode i,
+
+X_t^-=P_ti+A_t^d (X_t^+-P_ti)(A_i^d)^T/lambda^d.
+
+This follows by iterating the affine cross-Gramian recurrence and subtracting its fixed point. At a reset a_new=R z+S a_old, U_new=R L+S U_old, so X_t^+=P_tz R^T+X_t^- S^T. A memory-only checkpoint (S=0) makes X_t=P_tz R^T exactly; previous event records can be discarded. Start with U=K_initial, valid for zero prehistory. By induction replaying at most K retained events evaluates X_t for a target supplied for the first time. This is an exact-arithmetic identity, not a novelty claim. Persistent metadata does not grow with number of possible target modes for bounded orders and fixed event cap. Each event needs a Sylvester solve (implemented by a dense Kronecker solve) and matrix powers, hence switching cost grows with retained event count and order. Temporary workspace is not counted by the persistent scalar metric.
+
+The tracker separately maintains Z=L U^T and W=U U^T via identical flow and reset identities. Orthogonal innovation V=W-Z^T Z; retain positive eigenspace with N V N^T=I. Set w=N(a-Z^T z), T=(X_t-P_tz Z)N^T. Estimate xhat=P_tz z+T w. The remaining history radius is sqrt(E-||z||^2-||w||^2); target residual Gramian M=K_t K_t^T-P_tz P_tz^T-T T^T. Certificate b=sqrt(lambda_max(M))*radius. This is the minimax radius over the relaxed weighted-history ball conditioned on retained exact observations, not necessarily over the physically realizable input histories. The checkpoint discards information, but returns a valid memory-only certificate. With bounded input, all certificates are bounded by memory-only gain times Umax/sqrt(1-lambda), for exact arithmetic. No guarantee of realized pointwise improvement over other methods.
+
+## Strong baseline: delayed recursive memory and exact replay
+At time n store recent L0 samples and memory at n-L0, z_d, with corresponding E_d. For zero prehistory and shorter runs, use available samples only. Define R=P_tz and V_t=P_tt-R R^T. Estimate xhat(n)=A_t^L0 R z_d+sum_{k=0}^{L0-1} A_t^k B_t u[n-1-k]. Since the recent samples are exact, uncertainty comes only from older history: e(n)=A_t^L0 (x_t(n-L0)-R z_d). Thus
+
+b_hybrid=sqrt(lambda_max(A_t^L0 V_t (A_t^L0)^T))*sqrt(E_d-||z_d||^2).
+
+The raw-replay bound replaces V_t with P_tt and removes ||z_d||^2. Hybrid dominates raw replay in certified radius for the same L0 and exact arithmetic, but uses r extra state scalars and model coefficients. Replay may cost O(L0) sample updates; it is not a novelty claim. Strong empirical dominance over the event-log prototype is observed here.
+
+## Floating-point extension (derived only, not certified in software)
+Suppose certified upper energy E+ and a certified memory error ||z_d-z_hat||<=delta_z, with exact R,A and exact replay. Then E_d-||z_d||^2 <= E+ - max(0,||z_hat||-delta_z)^2. If the right side is negative, the assumed data/error bounds are inconsistent; fail closed. For a computed estimate with additional certified evaluation error delta_eval, use b_safe = sqrt(gamma2_upper)*sqrt(E+ - max(0,||z_hat||-delta_z)^2) + ||A^L0 R||_upper delta_z + delta_eval. gamma2_upper must be a verified upper bound on the largest eigenvalue above, and all inequalities evaluated outward. If input data are quantized, an additional model/input uncertainty term is needed. The necessary verified constants and directed rounding are not implemented; do not describe the numerical tests as formal finite-precision certification.

@@ -1,0 +1,6 @@
+index,method,in_model_n,correct_singleton,out_of_model_n,out_of_model_singleton,out_of_model_empty,total_remaining
+0,coordinate,32,5,8,2,0,239
+1,interval_branch,32,5,8,2,0,236
+2,joint,32,25,8,1,5,62
+3,joint_branch,32,25,8,1,5,62
+4,mixed_port_joint,32,32,8,1,7,33
