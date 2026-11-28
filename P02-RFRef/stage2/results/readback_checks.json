@@ -1,0 +1,12 @@
+{
+  "runRows": 2400,
+  "pilotRows": 3200,
+  "scheduleScores": 144,
+  "uniqueSpecimens": 800,
+  "sectorExceedsAnalytic": 0,
+  "sectorViolations": 0,
+  "pilotFullViolations": 0,
+  "maxSectorErrorRatio": 0.38380468791750716,
+  "maxPilotFullRatio": 0.8449340284707627,
+  "commonCancellationDifference": 3.122502256758253e-16
+}
