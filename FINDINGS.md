@@ -19,3 +19,6 @@ No journal submission approved on these results alone. P03 and P05 retain useful
 ## Data provenance
 
 The original local archive is authoritative. Retrieved CSV copies are explicitly noncanonical and may contain truncated records or changed numerical representations. The complete original files are required to reproduce results.
+
+## P02 RFRef — Stage 1 (29 November 2026)
+1,200 smooth-drift in-model simulations plus 300 unmodelled transient stress trials. Timestamp-aware interpolation pooled RMSE 0.0024373 vs simple average reference scans 0.0055190. Structured global bound median radius 0.010327; 1,033/1,200 <=0.03, zero observed in-model violations. Original disk radius median 0.024382; 712/1,200 <=0.03 (per-case drift bound). Unmodelled DUT transient causes 283/300 structured bound violations; accounting for the transient restores coverage but no radius <=0.03. Conditional proceed to a single validation gate; no established novelty, formal finite-precision verification or physical validation. [Details](P02-RFRef/stage1/README.md).

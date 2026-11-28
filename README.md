@@ -7,7 +7,8 @@ Unpublished exploratory research; not peer reviewed. All archived numerical resu
 | P03 StateWeave DSP | 2–3 | Hold: hybrid replay outperformed event-log architecture |
 | P04 PiezoWeave | 1 | Hold: close prior art; no consistent advantage from passive termination diversity |
 | P05 CircuitCert | 1–4 | Hold: conventional mixed-port designs outperformed robust selector |
-| P01, P02, P06 | Proposed/reserve | No completed experimental package |
+| P02 RFRef | 1 | Conditional: promising bounded-error RF calibration, novelty and hardware unverified |
+| P01, P06 | Proposed/reserve | No completed experimental package |
 
 See [FINDINGS.md](FINDINGS.md) for the main results and negative findings.
 
@@ -20,3 +21,6 @@ The `readable-copies/` directory contains 62 retrieved research notes, source fi
 ## Research integrity
 
 External SPICE validation, physical experiments, and full-text originality review remain outstanding where indicated by the stage notes. Do not treat solver convergence, numerical simulation or conditional certification as field validation. No open-source license has been selected. This repository is public.
+
+## P02 Stage 1 (new, direct import)
+[RFRef research package](P02-RFRef/stage1/README.md): simulation source, full generated CSV data, mathematical derivations, prior-art assessment and verification. Unlike earlier retrieved copies, P02 data were generated and committed directly; no file-reading truncation. The legacy canonical archive remains separately pending unless subsequently imported.
