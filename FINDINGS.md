@@ -1,0 +1,21 @@
+# Research findings and decision log
+
+Summary of the previously executed exploratory simulations (not newly rerun during archive import). All conclusions are subject to the assumptions in the stage-specific notes. No physical experiments or journal submissions are represented here.
+
+| Project/stage | Main result | Decision |
+|---|---|---|
+| P03 stage 2 | Correlation-aware reconstruction pooled RMS 0.070324 versus balanced memory 0.182890; 0 observed certificate violations across 36,504 switching events at the stated tolerance. Metadata overhead was substantial. | Advance to scalability test |
+| P03 stage 3 | Event-log (16) RMS 0.082372; hybrid (16 samples) RMS 0.053233; hybrid (128 samples) RMS 0.005107. Simpler architecture outperformed proposed method. | Hold |
+| P05 stage 1 | Reconfigurable load uniquely identified 223/270 simulated cases versus 58 fixed-load and 11 unloaded. | Advance |
+| P05 stage 2 | Joint certification increased unique identifications from 107 to 199 of 248 with diverse D-optimal design. Out-of-library cases exposed misleading singleton conclusions. | Advance |
+| P05 stage 3 | Mixed voltage/current measurements yielded 32/32 conditional in-model identifications versus 25/32 voltage-only. One of eight out-of-model cases still admitted a misleading alternative witness. | Advance |
+| P05 stage 4 | On 88 held-out cases, mixed E-optimal gave 84 witnessed unique diagnoses vs 77 for proposed robust proxy. Proposed design separated 68/224 fault pairs using its conservative disk criterion, but failed the comparative performance gate. | Hold |
+| P04 stage 1 | 600 parameter-recovery simulations. Three-load diversity did not consistently improve over fixed termination repetitions at equal observation count; literature contains close prior art. | Hold original concept |
+
+## Publication strategy
+
+No journal submission approved on these results alone. P03 and P05 retain useful numerical platforms. P04 is an exploratory coupled electromechanical model, not a calibrated beam or finite-element experiment. Future work should identify an unmet physical measurement capability and establish originality before committing to hardware. All mathematical guarantees are conditional on the declared models, bounds and arithmetic assumptions.
+
+## Data provenance
+
+The original local archive is authoritative. Retrieved CSV copies are explicitly noncanonical and may contain truncated records or changed numerical representations. The complete original files are required to reproduce results.

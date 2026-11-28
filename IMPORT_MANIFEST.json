@@ -2,307 +2,256 @@
   "files": [
     {
       "path": "P03-StateWeave/stage2/README.md",
-      "source": "file_000000001160820ba6234b586189b291",
       "lines": 28,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P03-StateWeave/stage2/docs/theory.md",
-      "source": "file_0000000043e481fa8bd27c62125fe170",
       "lines": 36,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P03-StateWeave/stage2/docs/prior_art.md",
-      "source": "file_00000000ed9081faa5d2ecf976cae0ea",
       "lines": 16,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P03-StateWeave/stage2/results/all_methods_summary.csv",
-      "source": "file_00000000b8d081fa92db267ad9fc7a3c",
       "lines": 9,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P03-StateWeave/stage2/results/independent_checks.csv",
-      "source": "file_000000007648820bb39800b7d4e72363",
       "lines": 12,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P03-StateWeave/stage3/THEORY.md",
-      "source": "file_000000003324820bac9bfa543c064962",
       "lines": 19,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P03-StateWeave/stage3/PRIOR_ART.md",
-      "source": "file_00000000f44081fa814a9c18e4a894ed",
       "lines": 12,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P03-StateWeave/stage3/stage3.py",
-      "source": "file_00000000ac6c81faaabeaa526f2f0b37",
       "lines": 111,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P03-StateWeave/stage3/results/summary.csv",
-      "source": "file_00000000c68881faa56e762abc8817a3",
       "lines": 9,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P03-StateWeave/stage3/results/independent_event_checks.csv",
-      "source": "file_00000000f07c820b8b5e30b5cc998065",
       "lines": 93,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P03-StateWeave/stage3/results/serial_timing.csv",
-      "source": "file_00000000293081fa88d2d0c823d53efc",
       "lines": 21,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P05-CircuitCert/stage1/README.md",
-      "source": "file_000000002834820b9dae5c281cd05111",
       "lines": 15,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage1/THEORY.md",
-      "source": "file_0000000046d4820bbc6e462613fe5bcd",
       "lines": 11,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage1/PRIOR_ART.md",
-      "source": "file_00000000023081fa8dbed8862cc18c3f",
       "lines": 19,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage1/run.py",
-      "source": "file_00000000487081fa8fcc005033103943",
       "lines": 98,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage1/verify.py",
-      "source": "file_00000000076481faab320539cfd2e4cd",
       "lines": 28,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage1/results/summary.csv",
-      "source": "file_000000009f74820ba333c15c08626038",
       "lines": 12,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P05-CircuitCert/stage1/results/checks.txt",
-      "source": "file_000000003118820bacebcf9f4b9ff4cf",
       "lines": 4,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage1/results/exact_checks.txt",
-      "source": "file_00000000f8ec820b994302bd9bea84a7",
       "lines": 1,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/README.md",
-      "source": "file_000000006458820b8a7621a7d40e83b8",
       "lines": 17,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/THEORY.md",
-      "source": "file_000000009db481fab098cb45dc634245",
       "lines": 16,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/PRIOR_ART.md",
-      "source": "file_00000000d6c081faad2a3e3285bcb7f9",
       "lines": 13,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/run.py",
-      "source": "file_0000000065cc81faa4be71456283c783",
       "lines": 111,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/joint.py",
-      "source": "file_00000000706481fa80f9f4286efa4d97",
       "lines": 27,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/refine.py",
-      "source": "file_00000000b160820b97460f5981667596",
       "lines": 24,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/stress.py",
-      "source": "file_00000000e90c81faa6cd39df2501dfe3",
       "lines": 20,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/verify.py",
-      "source": "file_00000000b85881fa91b39f10f085c8ab",
       "lines": 21,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage2/results/joint_summary.csv",
-      "source": "file_00000000688881fabeaced1c52d3eb54",
       "lines": 33,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P05-CircuitCert/stage2/results/independent_checks.txt",
-      "source": "file_0000000004bc820bb8ff966c87ad5cea",
       "lines": 1,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/README.md",
-      "source": "file_00000000594c820bafaa00fb6a04217d",
       "lines": 29,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/THEORY.md",
-      "source": "file_000000004d54820bba24f7fe60483296",
       "lines": 22,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/PRIOR_ART.md",
-      "source": "file_0000000035c4820b8f585349366486ce",
       "lines": 13,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/stage3.py",
-      "source": "file_00000000363081fa91f7ee1977c38ed8",
       "lines": 154,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/polynomial.py",
-      "source": "file_00000000b4d4820ba6f9601055fb976c",
       "lines": 42,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/port_design.py",
-      "source": "file_00000000e078820b83575ce0f0037ab8",
       "lines": 20,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage3/results/summary.csv",
-      "source": "file_00000000c2c081fabe5b145954dedbbe",
       "lines": 8,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P05-CircuitCert/stage3/results/verification.txt",
-      "source": "file_00000000d27881fa864b5bf1dabfbd65",
       "lines": 7,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/README.md",
-      "source": "file_00000000bd5c820ba64d35ce08c12756",
       "lines": 32,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/THEORY.md",
-      "source": "file_00000000a4dc81fa9afbe6d95aae485e",
       "lines": 17,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/PRIOR_ART.md",
-      "source": "file_0000000022d081fa8a1a037b3ea3cf36",
       "lines": 13,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/stage4.py",
-      "source": "file_000000007a80820b802f827bf8bd5d0c",
       "lines": 83,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/joint_check2.py",
-      "source": "file_000000004194820bbc989bfcc7554898",
       "lines": 55,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/cover_check.py",
-      "source": "file_00000000e288820b9fbb77e5be49bd6e",
       "lines": 22,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/verify_spice.py",
-      "source": "file_00000000bd00820ba5f0529c2b72992e",
       "lines": 29,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P05-CircuitCert/stage4/results/summary.csv",
-      "source": "file_00000000fd7c81fa8c3aeed3069a0f19",
       "lines": 10,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P05-CircuitCert/stage4/results/joint_summary.csv",
-      "source": "file_00000000fb5c81fabe6e779de1fcfd05",
       "lines": 7,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P05-CircuitCert/stage4/results/verification.txt",
-      "source": "file_00000000408481fa8132053a7facca4d",
       "lines": 1,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P04-Electromechanical/stage1/README.md",
-      "source": "file_0000000071b081fa851fb87b2eeab458",
       "lines": 19,
       "representation": "Text retrieval; original bytes not verified"
     },
     {
       "path": "P04-Electromechanical/stage1/results/summary.csv",
-      "source": "file_000000004a90820b89d59d10e221f69d",
       "lines": 16,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P04-Electromechanical/stage1/results/jacobian.csv",
-      "source": "file_00000000f260820bb070a0f5167057ba",
       "lines": 16,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     },
     {
       "path": "P04-Electromechanical/stage1/results/checks.csv",
-      "source": "file_000000005adc820b93f0bf29eb430fd6",
       "lines": 4,
       "representation": "Parsed table or text; may change precision, rows or column representation"
     }
@@ -310,7 +259,6 @@
   "failed": [
     {
       "path": "P03-StateWeave/stage3/README.md",
-      "id": "file_00000000d724820b8a7621a7d40e83b8",
       "reason": [
         "File is not visible in the requested files surface. Use a visible files.search/files.list/files.find/files.read citation reference such as turn2file0, or pass a file_id that appeared in one of those results."
       ]

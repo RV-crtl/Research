@@ -2,7 +2,6 @@
   "files": [
     {
       "path": "readable-copies/P03-StateWeave/stage3/results/stage3_runs.retrieved.csv",
-      "source": "file_000000001de081fa909ad8dcb19200f0",
       "expectedRows": 216,
       "records": 216,
       "has_more": false,
@@ -10,7 +9,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage1/results/runs.retrieved.csv",
-      "source": "file_000000000f7081fab986b4bb9471a803",
       "expectedRows": 810,
       "records": 419,
       "has_more": false,
@@ -18,7 +16,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage2/results/runs.retrieved.csv",
-      "source": "file_0000000050b8820bb46621b40d572635",
       "expectedRows": 1488,
       "records": 102,
       "has_more": false,
@@ -26,7 +23,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage2/results/joint.retrieved.csv",
-      "source": "file_0000000005ec81faba2f2990876aff25",
       "expectedRows": 1240,
       "records": 997,
       "has_more": true,
@@ -34,7 +30,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage2/results/stress.retrieved.csv",
-      "source": "file_000000007818820b820d0da24be62c43",
       "expectedRows": 122,
       "records": 122,
       "has_more": false,
@@ -42,7 +37,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage3/results/runs.retrieved.csv",
-      "source": "file_000000003b90820bb0c0d9cf7bafc672",
       "expectedRows": 160,
       "records": 160,
       "has_more": false,
@@ -50,7 +44,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage3/results/port_design.retrieved.csv",
-      "source": "file_000000009f8c81fab73157be99b46f40",
       "expectedRows": null,
       "records": 40,
       "has_more": false,
@@ -58,7 +51,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage3/results/calibration.retrieved.csv",
-      "source": "file_0000000055d481faab8b2ed721566b0d",
       "expectedRows": null,
       "records": 40,
       "has_more": false,
@@ -66,7 +58,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage4/results/heldout.retrieved.csv",
-      "source": "file_000000004388820b8baa9940b9dfab58",
       "expectedRows": 9240,
       "records": 997,
       "has_more": true,
@@ -74,7 +65,6 @@
     },
     {
       "path": "readable-copies/P05-CircuitCert/stage4/results/separation_certificates.retrieved.csv",
-      "source": "file_00000000b81c81fab2de5c333d3512d4",
       "expectedRows": 523,
       "records": 523,
       "has_more": false,
@@ -82,7 +72,6 @@
     },
     {
       "path": "readable-copies/P04-Electromechanical/stage1/results/runs.retrieved.csv",
-      "source": "file_00000000670c81fa95e1a4f5d3bb6c59",
       "expectedRows": 600,
       "records": 600,
       "has_more": false,
