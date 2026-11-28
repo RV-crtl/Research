@@ -1,0 +1,168 @@
+{
+  "summaries": [
+    {
+      "design": "original",
+      "family": "all",
+      "n": 800,
+      "rmse": 0.002772315765977811,
+      "median_bound": 0.018469740985646098,
+      "median_sector": 0.01842329621358725,
+      "bound_useful": 474,
+      "sector_useful": 476,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "original",
+      "family": "quadratic",
+      "n": 400,
+      "rmse": 0.003102630134326094,
+      "median_bound": 0.01848381841503231,
+      "median_sector": 0.018433795874362464,
+      "bound_useful": 232,
+      "sector_useful": 232,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "original",
+      "family": "tanh",
+      "n": 400,
+      "rmse": 0.0023969054345447023,
+      "median_bound": 0.018469740985646098,
+      "median_sector": 0.01842329621358725,
+      "bound_useful": 242,
+      "sector_useful": 244,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "nominal_minimax",
+      "family": "all",
+      "n": 800,
+      "rmse": 0.0032639671846012154,
+      "median_bound": 0.01885008431648373,
+      "median_sector": 0.01878888370374229,
+      "bound_useful": 466,
+      "sector_useful": 467,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "nominal_minimax",
+      "family": "quadratic",
+      "n": 400,
+      "rmse": 0.0037285616467155115,
+      "median_bound": 0.01891023709856208,
+      "median_sector": 0.018844818516705823,
+      "bound_useful": 226,
+      "sector_useful": 226,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "nominal_minimax",
+      "family": "tanh",
+      "n": 400,
+      "rmse": 0.002721174674832412,
+      "median_bound": 0.018797229865619124,
+      "median_sector": 0.018739195328826667,
+      "bound_useful": 240,
+      "sector_useful": 241,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "symmetric",
+      "family": "all",
+      "n": 800,
+      "rmse": 0.004706938493721778,
+      "median_bound": 0.022528510919726033,
+      "median_sector": 0.022484438801652164,
+      "bound_useful": 428,
+      "sector_useful": 429,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "symmetric",
+      "family": "quadratic",
+      "n": 400,
+      "rmse": 0.005454313732963626,
+      "median_bound": 0.022481255548459606,
+      "median_sector": 0.022440201499141853,
+      "bound_useful": 213,
+      "sector_useful": 214,
+      "bound_violations": 0,
+      "sector_violations": 0
+    },
+    {
+      "design": "symmetric",
+      "family": "tanh",
+      "n": 400,
+      "rmse": 0.0038158880578135455,
+      "median_bound": 0.02268227901252326,
+      "median_sector": 0.022610522765852435,
+      "bound_useful": 215,
+      "sector_useful": 215,
+      "bound_violations": 0,
+      "sector_violations": 0
+    }
+  ],
+  "ps": [
+    {
+      "kind": "clean",
+      "n": 800,
+      "single_rmse": 0.0032639671846012154,
+      "duplicate_rmse": 0.0031338845697194617,
+      "pilot_rmse": 0.0029471578122900605,
+      "median_bound": 0.019023607812931644,
+      "alarms": 0,
+      "assumed_violations": 0,
+      "full_violations": 0,
+      "full_useful": 512
+    },
+    {
+      "kind": "common",
+      "n": 800,
+      "single_rmse": 0.06305857046222103,
+      "duplicate_rmse": 0.06304789318165357,
+      "pilot_rmse": 0.0029471578122900553,
+      "median_bound": 0.019023607812931644,
+      "alarms": 778,
+      "assumed_violations": 0,
+      "full_violations": 0,
+      "full_useful": 512
+    },
+    {
+      "kind": "mixed",
+      "n": 800,
+      "single_rmse": 0.06305673047725349,
+      "duplicate_rmse": 0.06304570902960772,
+      "pilot_rmse": 0.0033406688182760717,
+      "median_bound": 0.021720161520589712,
+      "alarms": 778,
+      "assumed_violations": 0,
+      "full_violations": 0,
+      "full_useful": 496
+    },
+    {
+      "kind": "dut_only",
+      "n": 800,
+      "single_rmse": 0.06368700746545668,
+      "duplicate_rmse": 0.0636850107546167,
+      "pilot_rmse": 0.0636903548764466,
+      "median_bound": 0.1282011397563506,
+      "alarms": 0,
+      "assumed_violations": 687,
+      "full_violations": 0,
+      "full_useful": 0
+    }
+  ],
+  "chosen": {
+    "0.05|0.0005": "-2:-3:-1|1:3:2",
+    "0.05|0.002": "-2:-3:-1|1:3:2",
+    "0.2|0.0005": "-2:-3:-1|1:3:2",
+    "0.2|0.002": "-2:-3:-1|1:3:2"
+  }
+}
