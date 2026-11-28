@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "inModel": 1200,
+    "finite": 1200,
+    "violations": 0,
+    "maxRatio": 0.4395800251739889,
+    "oracleRoundtrip": 8.005932084973443e-16,
+    "twoRefAmbiguity": 0.12369316876852982,
+    "stress": 300,
+    "stressFinite": 300,
+    "stressViolations": 247,
+    "twoRefFixedError": 2.220446049250313e-16
+  },
+  "pooled": {
+    "in_model": {
+      "n": 1200,
+      "previous": 0.013738721118869224,
+      "next": 0.012158314766764235,
+      "mean_refs": 0.005518959414650981,
+      "mean_coeff": 0.005521813548760524,
+      "interp_refs": 0.0024373202753028783,
+      "affine": 0.07644985891158873,
+      "oracle": 0.001153971287066702,
+      "useful": 712
+    },
+    "transient_stress": {
+      "n": 300,
+      "previous": 0.06492984107398607,
+      "next": 0.06375512710740573,
+      "mean_refs": 0.0631069748504214,
+      "mean_coeff": 0.06310898635826248,
+      "interp_refs": 0.0627116185145674,
+      "affine": 0.09704180348428425,
+      "oracle": 0.06279510614158369,
+      "useful": 184
+    }
+  }
+}
