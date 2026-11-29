@@ -1,0 +1,3 @@
+# Executed pilot evidence
+
+P03_StateWeave_Replay_Pilot.zip: 220827 bytes, 12 files, SHA-256 `01ae35e9f0b9f1dab4753a8c9744bd8f444312ecfbf6a20baacd2b6670d52d09`. Complete archive includes executable Python and C sources, event-level results and sensitivity data. The binary ZIP and raw event-level data have not been transferred into this repository; the author download is authoritative. README and summary CSVs are retrieved text copies, not byte-verified originals. Float32 exceeded unadjusted analytic bound at 136/1860 events (max excess 3.675e-5); no tolerance failures among 1208 predicted successes (max 0.0007604564). No MCU timing or physical experiment. Research status: continue only after finite-precision bound and measured total-cost test.
