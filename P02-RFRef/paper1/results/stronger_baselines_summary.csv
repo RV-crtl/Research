@@ -1,0 +1,3 @@
+study,n,finite_compositional,finite_polynomial,common_compositional,median_compositional,median_centered_compositional,common_polynomial,median_polynomial,median_centered_polynomial,violations
+stage2,2400,2400,2400,2400,0.04945175647150031,0.019237215847356,2400,0.034525695221816255,0.019237215847356,0
+tracking_stress,900,600,760,600,0.06513973549747176,0.0371855412339175,760,0.11051719333289171,0.06608584525943151,0
