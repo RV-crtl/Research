@@ -1,6 +1,6 @@
 # P02 Stage 2 — prior art and hardware check (29 November 2026)
 
-- Julrat, Chongcheawchamnan, Khaoraphapong and Robertson, Analysis and design of a differential sampled-line six-port reflectometer (published online December 2012; IEEE TMTT 61(1), 244–255; DOI 10.1109/TMTT.2012.2227788), https://eprints.whiterose.ac.uk/id/eprint/82385/ — direct precedent for differential reflectometry and common-mode rejection. Author names, DOI and pagination verified against the university repository; full-text comparison outstanding.
+- Cheng et al. / publication record: Analysis and design of a differential sampled-line six-port reflectometer, https://eprints.whiterose.ac.uk/id/eprint/82385/ — direct precedent for differential reflectometry and common-mode rejection. Verify full bibliographic details before citation.
 - Keysight, Measurement Errors, https://helpfiles.keysight.com/csg/m9485a/s3_cals/errors.htm — reference/test receiver ratio and path variation.
 - Keysight, Applying Error Correction to Vector Network Analyzer Measurements, https://www.keysight.com/th/en/assets/7018-06761/application-notes/5965-7709.pdf — random, systematic, drift error and recalibration.
 - GNSS-R microwave interferometric reflectometer: hardware, calibration and validation, https://pmc.ncbi.nlm.nih.gov/articles/PMC6427221/ — direct/reflected channel calibration with USRP.
