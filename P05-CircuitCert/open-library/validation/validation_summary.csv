@@ -1,0 +1,5 @@
+family,n,truth_witness,no_witness,one_witness,multiple_witnesses,coordinate_empty,coordinate_singleton
+double_fault,96,0,96,0,0,78,17
+excess_parasitic,96,0,96,0,0,92,2
+gap_drift,96,0,80,16,0,16,37
+in_library,96,96,0,96,0,0,77

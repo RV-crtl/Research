@@ -1,0 +1,4 @@
+topology,case,component_zero_based,true_value,compatible_value,compatible_low,compatible_high
+RC3,0,1,0.824406119214615,0.799836404687023,0.5,0.8
+RC3,12,1,1.179860498597406,1.2028963957319312,1.2,1.5
+RCbridge,4,3,0.8280305508425162,0.7999999999999848,0.5,0.8
