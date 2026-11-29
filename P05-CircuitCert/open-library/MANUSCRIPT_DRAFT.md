@@ -2,7 +2,7 @@
 
 Ryan N. Verghese — Independent Researcher, Australia
 
-**Author-review draft, 29 November 2026. Not submitted, not peer-reviewed.**
+**Research archive, 29 November 2026. Superseded for submission by the six-page LaTeX/PDF author-review package described in FINAL_SUBMISSION.md. Not submitted, not peer-reviewed.**
 
 ## Abstract
 Fault dictionaries restrict diagnostic decisions to anticipated circuit conditions. A unique surviving dictionary entry is often useful, but does not demonstrate that the underlying circuit belongs to the dictionary. This work studies the interaction between measurement diversity, outer-enclosure tightness and incomplete analogue circuit fault libraries. We compare disk screening, determinant-residual coordinate screening, and an empirical nearest-neighbour rejection baseline on fresh simulated passive circuit specimens with bounded receiver errors. At 48 measurement configurations, the determinant screen rejected 78/96 double-fault cases and 92/96 excess-parasitic cases, versus 48/96 and 22/96 for disk screening; both retained every generating in-library hypothesis in 96 controls. Intermediate drift yielded 37/96 retained singleton hypotheses under determinant screening versus 20/96 under disk screening. An exact parallel-capacitance equivalence illustrates structural indistinguishability. A small additional joint linear-programming comparison produced only one further exclusion in 16 selected-by-index cases. Full modified-nodal fitting across all 4,160 specimen–hypothesis pairs yielded 112 exactly checked feasible witnesses. For three intermediate-drift specimens, exact vertex certificates excluded every competing dictionary entry, even though the generating parameter lay outside the assigned severity interval. The results support reporting library consistency separately from physical severity identification, not universal superiority or experimental instrument accuracy.
@@ -103,3 +103,9 @@ The project repository is https://github.com/RV-crtl/Research/tree/main/P05-Circ
 6. Set-membership methods in fault diagnosis and fault tolerant control. https://doi.org/10.2478/v10006-010-0046-y
 7. Guaranteed model-based fault detection in cyber–physical systems: A model invalidation approach. Automatica 93, 476–488 (2018). https://www.sciencedirect.com/science/article/pii/S0005109818301274
 8. Fault detection and identification relying on set-membership identifiability. https://www.sciencedirect.com/science/article/pii/S1367578813000114
+
+
+## Final exact replay audit
+All 384 distinct stored generating states were rechecked for exact gain disks, measurement residual bounds and membership in the declared dictionary. All passed. The 112 positive witnesses and 34 competing hypothesis exclusions were replayed from the original validation archive; both exact exclusion and singleton CSV files reproduced byte-for-byte. The 768 paired screening rows and 4,160 fitting records were counted from archived output, not rerun in full. The final submission package includes both original evidence ZIPs and the replay script.
+
+Recent relevant work: P. Sidyk, Diagnosis methods — or perhaps methods for solving inverse problems? On ambiguity groups and measurement accuracy in the diagnosis of linear analog circuits, International Journal of Electronics and Telecommunications (2026), https://doi.org/10.24425/ijet.2026.6332. This limits the contribution to the application-specific quantitative benchmark and exact severity counterexamples; it is not a new general ambiguity theorem.
