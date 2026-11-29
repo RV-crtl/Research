@@ -1,0 +1,12 @@
+{
+  "cases": 3300,
+  "finite": 3160,
+  "abstain": 140,
+  "upperUnitDisagreements": 0,
+  "serializedTruthExclusions": 0,
+  "storedLowerExceedsUpper": 0,
+  "staticInputChecks": 3600,
+  "staticInputFailures": 0,
+  "baselineRows": 3300,
+  "method": "Independent BigInt evaluation via factored P,Q and unit finite differences for exact derivatives; bisection integer square roots. Stored lower witnesses not regenerated in this audit; original witness generator performed membership checks."
+}
