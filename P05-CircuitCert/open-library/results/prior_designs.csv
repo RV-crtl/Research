@@ -1,0 +1,5 @@
+topology,method,queries,guaranteed_pairs,total_pairs,current_queries,finite_disks,total_disks
+RC2,mixed_E,30;41;24;22;23;16;31;20,16,36,3,72,72
+RC3,mixed_E,7;24;28;43;8;18;16;10,18,78,2,104,104
+RCmesh,mixed_E,15;27;8;41;0;44;45;43,12,55,5,88,88
+RLCmesh,mixed_E,21;28;24;38;39;36;30;34,8,55,2,88,88
