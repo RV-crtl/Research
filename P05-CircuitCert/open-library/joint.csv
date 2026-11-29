@@ -1,0 +1,17 @@
+topology,family,case,intersection,joint,lp_exclusions
+RC2,in_library,0,1,1,0
+RC2,gap_drift,0,1,1,0
+RC2,double_fault,0,0,0,0
+RC2,excess_parasitic,0,0,0,0
+RC3,in_library,0,2,2,0
+RC3,gap_drift,0,1,1,0
+RC3,double_fault,0,0,0,0
+RC3,excess_parasitic,0,0,0,0
+RCbridge,in_library,0,3,3,0
+RCbridge,gap_drift,0,2,2,0
+RCbridge,double_fault,0,1,1,0
+RCbridge,excess_parasitic,0,0,0,0
+RLCseries,in_library,0,1,1,0
+RLCseries,gap_drift,0,1,0,1
+RLCseries,double_fault,0,0,0,0
+RLCseries,excess_parasitic,0,0,0,0

@@ -1,0 +1,5 @@
+topology,independent_nodal_checks,max_abs_response_difference,exact_generating_witnesses
+RC2,160,7.447602459741819e-16,4
+RC3,160,1.1322097734007353e-15,4
+RCbridge,32,1.0026641665932502e-15,4
+RLCseries,32,1.5218182408308988e-15,4

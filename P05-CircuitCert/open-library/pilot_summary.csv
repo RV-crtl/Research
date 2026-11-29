@@ -1,0 +1,13 @@
+family,method,n,empty,singleton,multiple
+in_library,8_mixed_E,800,0.0,0.58,0.42
+in_library,16_random_mean,8000,0.0,0.6265,0.3735
+in_library,48_all,800,0.0,0.6625,0.3375
+gap_drift,8_mixed_E,800,0.02,0.09125,0.88875
+gap_drift,16_random_mean,8000,0.023,0.129125,0.847875
+gap_drift,48_all,800,0.0325,0.17125,0.79625
+double_fault,8_mixed_E,800,0.395,0.43625,0.16875
+double_fault,16_random_mean,8000,0.468125,0.41875,0.113125
+double_fault,48_all,800,0.545,0.365,0.09
+excess_parasitic,8_mixed_E,800,0.0,0.0,1.0
+excess_parasitic,16_random_mean,8000,0.053375,0.040875,0.90575
+excess_parasitic,48_all,800,0.26625,0.0975,0.63625
