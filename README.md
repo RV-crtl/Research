@@ -7,7 +7,7 @@ Unpublished exploratory research; not peer reviewed. All archived numerical resu
 | P03 StateWeave DSP | 2–3 | Hold: hybrid replay outperformed event-log architecture |
 | P04 PiezoWeave | 1 | Hold: close prior art; no consistent advantage from passive termination diversity |
 | P05 CircuitCert | 1–4 | Hold: conventional mixed-port designs outperformed robust selector |
-| P02 RFRef | 1–2 | Hold: timing proxy loses, common-mode pilot has close prior art and DUT-only blind spot |
+| P02 RFRef | Paper 1 | Manuscript development: finite-error uncertainty enclosure; instrument concept remains on hold |
 | P01, P06 | Proposed/reserve | No completed experimental package |
 
 See [FINDINGS.md](FINDINGS.md) for the main results and negative findings.
@@ -27,3 +27,6 @@ External SPICE validation, physical experiments, and full-text originality revie
 
 ## P02 Stage 2 — final feasibility gate
 [RFRef Stage 2](P02-RFRef/stage2/README.md): 800 independent specimens, 2,400 timing evaluations, 3,200 pilot scenario evaluations, 144 nominal design scores, mathematical derivations and verified full text datasets. Hold as a publication candidate; P01 is next proposed investigation.
+
+## Paper 1 — publication-focused manuscript
+[Manuscript and verification package](P02-RFRef/paper1/README.md). 3,300 numerical evaluations, 26,400 checked witnesses, integer arithmetic and a complete draft manuscript. Candidate for Measurement Science and Technology, subject to independent author review and targeted novelty verification. P01 exploration deferred.

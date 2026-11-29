@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\newcommand{\abs}[1]{\left|#1\right|}
+\title{Certified finite-error enclosures for one-port vector network analyser calibration}
+\author{Author and affiliation to be confirmed}
+\date{Working manuscript --- 29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+One-port vector network analyser (VNA) calibration is a rational transformation of complex reference and device-under-test observations. Successive uncertainty-disk operations can introduce dependency overestimation, whereas first-order uncertainty propagation omits finite nonlinear terms. This work develops an a posteriori finite-error enclosure by centring the quadratic numerator and denominator of the short--open--load calibration map about the observed data. Attainable-error witnesses bound its conservatism over the same product of input disks. Integer complex arithmetic and integer square-root bounds permit exact checking of the enclosure for decimal inputs. In 2,400 simulated time-dependent calibration evaluations, the median enclosure radius was 0.01924, compared with 0.04945 for compositional disk arithmetic and 0.03453 for an uncentred polynomial bound with identical inputs. The median upper-to-attainable-error ratio was 1.033. In 900 additional weak-tracking stress cases, the method returned finite certificates in 760 cases and abstained in 140. All 26,400 candidate perturbations were checked against their input disks. The results support a conditional deterministic uncertainty method; they do not establish physical VNA accuracy or probability coverage.
+\end{abstract}
+\noindent\textbf{Keywords:} vector network analyser; calibration; bounded-error estimation; complex uncertainty; rational enclosure.
+
+\section{Introduction}
+Complex reflection coefficients are central to impedance characterisation, microwave sensing and electrical metrology. Standard one-port calibration corrects directivity, reflection tracking and source match using known terminations. Imperfections in the calibration standards affect the corrected result \cite{stumper,nist}; instrument drift introduces a time-dependent contribution \cite{bystrov,euramet}. Uncertainty analysis must therefore describe both the uncertainty in observations and its propagation through the calibration map.
+
+Differential error regions for one-port measurements were developed by Yannopoulou and Zimourtopoulos \cite{yannopoulou}. Covariance propagation and metrological software supply further uncertainty evaluation methods \cite{zhu,metas}. Probabilistic propagation of distributions \cite{jcgm} answers a different question from the deterministic enclosure considered here. A first-order differential radius is not by itself a finite-error guarantee; a probabilistic coverage interval need not enclose every point of a given uncertainty set.
+
+This work investigates whether a finite-error bound can exploit the shared dependence of calibration numerator and denominator on the same complex observations, and whether its conservatism can be assessed against attainable errors rather than random samples. The contributions investigated are a centred polynomial enclosure, lower witnesses for its worst-case radius, exact integer evaluation and explicit abstention near denominator singularity. Centred forms and rational enclosures are established mathematics. The proposed application-specific formulation and tightness assessment are the candidate contribution; no new calibration standard, error model or instrument architecture is claimed.
+
+\section{Calibration and uncertainty model}
+At a fixed frequency the three-term model is
+\begin{equation}
+h(x)=d+\frac{gx}{1-sx},
+\label{eq:forward}
+\end{equation}
+where $x$ is the reflection coefficient, $d$ is directivity, $g$ is reflection tracking and $s$ is source match. Ideal reference coefficients are $-1,0,+1$. Let $n=h(-1)$, $m=h(0)$, $p=h(+1)$ and $y=h(x)$. Under nondegenerate calibration,
+\begin{equation}
+x=F(z)=P(z)/Q(z),\qquad z=(n,m,p,y),
+\label{eq:map}
+\end{equation}
+where
+\begin{align}
+P(z)&=(y-m)(p-n),\\
+Q(z)&=(p-m)(p-n)+(y-p)(n+p-2m)\\
+&=-2pn+mp+mn+yn+yp-2ym.
+\end{align}
+Indeed, expressing $h(x)=(a+bx)/(1-cx)$ gives $a=m$, $c=(n+p-2m)/(p-n)$ and $b=p-m-pc$. Substitution into $x=(y-a)/(b+yc)$ yields \eqref{eq:map}.
+
+Let $z_0$ be the observed data and $r_i\geq0$ the supplied deterministic radii. The admissible set is
+\begin{equation}
+\mathcal D=\{z_0+\delta:\abs{\delta_i}\leq r_i,\ i=1,\ldots,4\}.
+\end{equation}
+The simultaneous ideal-reference and DUT readings are assumed to belong to $\mathcal D$. The radii can incorporate standard imperfections, noise and drift if their effects are first bounded in observation coordinates. The disk product may conservatively enclose correlated errors; statistical independence is not required. We investigate
+\begin{equation}
+R_*=\sup_{z\in\mathcal D,\ Q(z)\ne0}\abs{F(z)-F(z_0)}.
+\label{eq:target}
+\end{equation}
+The estimate is fixed at $F(z_0)$; this is not minimax-centre optimisation. The algebraic map may be evaluated at nonphysical points in the relaxed set. Lower witnesses therefore concern \eqref{eq:target}, not necessarily physically realisable VNA error.
+
+\section{Centred finite-error enclosure}
+Both polynomials are homogeneous square-free quadratics. Write
+\begin{equation}
+P(z)=\sum_{i<j}a_{ij}z_i z_j,\quad Q(z)=\sum_{i<j}b_{ij}z_i z_j.
+\end{equation}
+Define $P_0=P(z_0)$, $Q_0=Q(z_0)$, $p_i=\partial_iP(z_0)$ and $q_i=\partial_iQ(z_0)$. The expansions are exact:
+\begin{align}
+\Delta P&=\sum_i p_i\delta_i+\sum_{i<j}a_{ij}\delta_i\delta_j,\\
+\Delta Q&=\sum_i q_i\delta_i+\sum_{i<j}b_{ij}\delta_i\delta_j.
+\end{align}
+Set
+\begin{equation}
+H=\sum_i\abs{q_i}r_i+\sum_{i<j}\abs{b_{ij}}r_i r_j.
+\end{equation}
+If $\abs{Q_0}>H$, then $Q$ is nonzero throughout the disk product.
+
+\paragraph{Proposition 1.} If $\abs{Q_0}>H$, then $R_*\leq U$, where
+\begin{align}
+C_i&=Q_0p_i-P_0q_i,\quad C_{ij}=Q_0a_{ij}-P_0b_{ij},\\
+A&=\sum_i\abs{C_i}r_i,\quad B=\sum_{i<j}\abs{C_{ij}}r_i r_j,\\
+U&=\frac{A+B}{\abs{Q_0}(\abs{Q_0}-H)}.
+\label{eq:bound}
+\end{align}
+\paragraph{Proof.}
+For every admissible perturbation,
+\begin{align}
+F(z_0+\delta)-F(z_0)
+&=\frac{Q_0\Delta P-P_0\Delta Q}{Q_0(Q_0+\Delta Q)}\\
+&=\frac{\sum_i C_i\delta_i+\sum_{i<j}C_{ij}\delta_i\delta_j}
+{Q_0(Q_0+\Delta Q)}.
+\end{align}
+The triangle inequality bounds the numerator by $A+B$; the reverse triangle inequality bounds the denominator below by $\abs{Q_0}(\abs{Q_0}-H)$. Both hold uniformly. \hfill$\square$
+
+The shared algebraic dependence is retained before magnitudes are taken. Define $H_P=\sum_i\abs{p_i}r_i+\sum_{i<j}\abs{a_{ij}}r_i r_j$. An uncentred polynomial baseline is
+\begin{equation}
+U_{\rm unc}=\frac{\abs{Q_0}H_P+\abs{P_0}H}{\abs{Q_0}(\abs{Q_0}-H)}.
+\end{equation}
+By the coefficient-wise triangle inequality, $U\leq U_{\rm unc}$ in exact arithmetic. Both use the same denominator test and inputs. If $\abs{Q_0}\leq H$, the method abstains; failure of the sufficient test does not prove a pole or physical nonidentifiability.
+
+\section{Attainable error and asymptotic tightness}
+For a common phase $\phi$, select
+\begin{equation}
+\delta_i(\phi)=r_i e^{j\phi}\frac{\overline{C_i}}{\abs{C_i}},
+\label{eq:witness}
+\end{equation}
+with zero perturbation when $C_i=0$. The linear numerator terms add coherently. Evaluating the original rational map at admissible perturbations with nonzero denominator supplies attainable errors. The largest over a finite set of phases is a lower bound $W\leq R_*$, with no assertion of globally optimal phase selection.
+
+Scale the radii by $\lambda>0$ at fixed centre. Let $A_0,B_0,H_1,H_2$ be the unscaled linear numerator, quadratic numerator, linear denominator and quadratic denominator terms. Then
+\begin{equation}
+U(\lambda)=\frac{\lambda A_0+\lambda^2B_0}
+{\abs{Q_0}(\abs{Q_0}-\lambda H_1-\lambda^2H_2)}.
+\end{equation}
+If $Q_0\ne0$, as $\lambda\to0^+$,
+\begin{equation}
+U(\lambda)=\lambda A_0/\abs{Q_0}^2+O(\lambda^2).
+\end{equation}
+The witness \eqref{eq:witness} at fixed phase similarly attains an error $\lambda A_0/\abs{Q_0}^2+O(\lambda^2)$. Squeezing yields
+\begin{equation}
+R_*(\lambda)=\lambda A_0/\abs{Q_0}^2+O(\lambda^2).
+\end{equation}
+For $A_0>0$, $U/R_*\to1$. This is local asymptotic tightness, not uniform near-optimality for arbitrary radii. First-order differential propagation gives the leading term, but omitted finite terms can increase the actual error.
+
+\section{Integer-arithmetic evaluation}
+Input decimal numbers are parsed exactly on a common $10^{-40}$ grid, rejecting inputs that cannot be represented. Polynomial evaluation uses arbitrary-precision signed integers. For integer complex $a+jb$, let $v=a^2+b^2$ and $\ell=\lfloor\sqrt v\rfloor$. The magnitude lies between $\ell$ and $\ell+1$, with equality at both ends for perfect squares. Integer square-root evaluation permits outward magnitude bounds without floating-point decisions about denominator positivity.
+
+The calculation bounds $A,B,H$ upwards and $\abs{Q_0}$ downwards. The upper radius is rounded upward to integer units of $10^{-15}$. Witnesses are proposed by trigonometric calculations, shrunk slightly and represented as decimal integers; their squared moduli are checked exactly against the input radii. The cross-product error numerator is bounded below, its denominator above, and the witness error rounded downward. Authoritative upper and lower units are stored as integers, and ordering is checked in integer arithmetic. The certificate pertains to the supplied exact decimal disks. Upstream time-dependent radii use floating-point derivative envelopes; their construction is not directed-rounded. Thus this is not end-to-end formal metrological validation.
+
+\section{Numerical methodology}
+The first study reuses a prior time-dependent dataset comprising 800 distinct specimens and three paired schedules (2,400 evaluations). Bounded quadratic or hyperbolic-tangent coefficient trajectories use normalised drift rates 0.05 and 0.2, additive complex noise radii 0.0005 and 0.002, and 100 specimens per combination. Six reference observations surround a DUT observation. Linear interpolation supplies the estimated reference values; the interpolation remainder is at most $L_i\abs{t_i^-t_i^+}/2$ for $\abs{h_i''}\leq L_i$. Standard and observation errors contribute additional allowances. Identical input disks are supplied to all enclosure methods. The schedules are paired, not independent replications.
+
+The second study uses 900 new static cases. Tracking magnitudes are 0.02, 0.1 and 0.9 with phase 0.4 rad; directivity and source match are sampled in disks of radii 0.05 and 0.19. The DUT is sampled in a disk of radius 0.93. Each noise radius (0.0005, 0.005, 0.02) is tested with 100 specimens per tracking magnitude. Four observation errors are sampled uniformly in complex disks. The seed is \texttt{0x3712ac9d}. The rational form of \eqref{eq:forward} is used to check all four static observation constraints exactly on serialized parameters.
+
+Baselines are compositional disk arithmetic on the calibration expression, the uncentred quadratic enclosure and the first-order differential radius. The earlier structure-aware analytical bound with additional passivity and source-match constraints is recorded for context, not a strict same-domain comparison. Compositional disk arithmetic uses binary64. Eight equally spaced witness phases are evaluated per case; these are verified attainable candidates, not globally converged maxima.
+
+\section{Results}
+\subsection{Time-dependent calibration}
+Table~\ref{tab:drift} shows median radii. The centred bound is finite in all 2,400 evaluations; its median radius is 61.1\% lower than compositional disk arithmetic and 44.3\% lower than the uncentred bound. These are ratios of pooled medians, not median paired reductions.
+\begin{table}[ht]
+\centering
+\caption{Median uncertainty radii on the time-dependent dataset. Each schedule has 800 paired specimens.}
+\label{tab:drift}
+\begin{tabular}{lrrr}
+\toprule
+Schedule & Disk & Uncentred & Centred\\
+\midrule
+Original & 0.045989 & 0.030179 & 0.017226\\
+Nominal minimax & 0.047251 & 0.029165 & 0.018544\\
+Symmetric & 0.055492 & 0.038634 & 0.021215\\
+Pooled & 0.049452 & 0.034526 & 0.019237\\
+\bottomrule
+\end{tabular}
+\end{table}
+The pooled median $U/W$ is 1.03274 and its maximum is 1.19216. Since $W\leq R_*\leq U$, this measures a demonstrated bound on overestimation for each positive witness. The first-order radius is below a witness in all 2,400 cases at comparison tolerance $10^{-12}$. This does not invalidate first-order propagation as an approximation; it illustrates why it cannot be assumed to be a finite worst-case enclosure.
+\begin{figure}[ht]
+\centering
+\begin{tabular}{llr}
+Disk & \rule{49.45mm}{3mm} & 0.04945\\
+Uncentred & \rule{34.53mm}{3mm} & 0.03453\\
+Centred & \rule{19.24mm}{3mm} & 0.01924
+\end{tabular}
+\caption{Pooled median radii using identical input disks. Bar lengths are proportional to radius.}
+\end{figure}
+\subsection{Weak tracking}
+Table~\ref{tab:stress} shows the limitation of the denominator test. Finite certificates occur in 760/900 cases, versus 600 for compositional disk arithmetic. The median $U/W$ among accepted stress cases is 1.05427, but its maximum is approximately 86.1; the ordinary-regime near-tightness does not extend uniformly to weak tracking.
+\begin{table}[ht]
+\centering
+\caption{Static stress cases (300 per tracking magnitude). Median radii and ratios are conditional on finite centred certificates.}
+\label{tab:stress}
+\begin{tabular}{rrrrr}
+\toprule
+$\abs g$ & Finite centred & Finite disk & Median $U$ & Median $U/W$\\
+\midrule
+0.02 & 168 & 100 & 0.098881 & 1.08046\\
+0.10 & 292 & 200 & 0.175414 & 1.13321\\
+0.90 & 300 & 300 & 0.014911 & 1.01263\\
+\bottomrule
+\end{tabular}
+\end{table}
+The first-order radius lies below a witness in 834/900 stress cases. All 3,600 static observation constraints pass the integer check. Across both studies 26,400 perturbations are checked, no finite centred upper bound is below its verified lower witness, and no serialized ground truth is excluded in the 3,160 accepted cases. These are internal consistency checks, not estimates of hardware failure probability. A total of 140 cases abstain.
+
+\section{Discussion}
+The principal benefit is algebraic dependency cancellation before taking uncertainty magnitudes. The point estimate itself is unchanged. Smaller deterministic enclosures may permit less unnecessary rejection conditional on credible input radii. For example, 1,390/2,400 time-dependent evaluations meet an illustrative radius threshold of 0.03. This is not a calibrated application specification.
+
+The uncentred comparison is directly interpretable because it uses the same polynomial and denominator test. Lower witnesses assess tightness without inferring worst-case behaviour from random coverage. Only a fixed small number of coefficients is needed for the upper bound; the optional witness calculation scales linearly in phase count. No runtime advantage over optimised commercial metrology software is claimed.
+
+The paper is theoretical and simulation-based. No hardware measurement, traceability chain or calibration-kit characterisation was performed. The product-disk relaxation can overstate uncertainty relative to physically possible joint observations. Lower witnesses do not impose passivity or common drift trajectories. The method cannot identify unmodelled disturbances. A deterministic radius is not a GUM standard uncertainty or a probability coverage interval: the intended role is complementary. The relationship to established centred rational interval methods and the closest finite-error VNA formulations requires full-text comparison before an originality claim can be finalised.
+
+\section{Conclusion}
+A centred quadratic representation of the one-port calibration map yields an explicit finite-error enclosure with a denominator-separation test. An attainable-error construction establishes asymptotic tightness and supplies numerical lower witnesses. The upper bound is substantially smaller than the compositional and uncentred baselines in the time-dependent dataset; weak tracking exposes the limits of the sufficient test and potential for large overestimation. Integer evaluation checks the bound for declared decimal inputs. Physical validation should establish credible input radii and compare the method with established metrological procedures.
+
+\section*{Data and code availability}
+Source, full numerical datasets and verification records are archived at \url{https://github.com/RV-crtl/Research/tree/main/P02-RFRef/paper1}. Time-dependent inputs are in the adjacent stage2 directory. All results are synthetic. Pin the final revision and reproduce locally before submission.
+
+\section*{AI disclosure (draft; author must confirm)}
+Generative AI (ChatGPT, OpenAI) materially assisted literature discovery, mathematical development, simulation software, numerical analysis and drafting. The prospective human author must independently verify the derivations, references, code and data, critically revise the manuscript and take responsibility for the final work before submission. Author identity, affiliation, contributions, funding and competing interests must be confirmed. No institutional endorsement is implied.
+
+\begin{thebibliography}{9}
+\bibitem{stumper} U. Stumper, Uncertainty of VNA S-parameter measurement due to non-ideal TMSO or LMSO calibration standards, \emph{Advances in Radio Science} 1 (2003), 1--8. \url{https://doi.org/10.5194/ars-1-1-2003}.
+\bibitem{nist} NIST, Correcting For Systematic Errors In One-Port Calibration-Standards (2003), publication record. \url{https://www.nist.gov/publications/correcting-systematic-errors-one-port-calibration-standards}.
+\bibitem{bystrov} A. Bystrov, Y. Wang and P. Gardner, Analysis of vector network analyzer thermal drift error, \emph{Metrology} 2 (2022), 150--160. \url{https://doi.org/10.3390/metrology2020010}.
+\bibitem{euramet} EURAMET, \emph{Guidelines on the Evaluation of Vector Network Analysers}, Calibration Guide No. 12. \url{https://www.euramet.org/Media/news/I-CAL-GUI-012_Calibration_Guide_No._12.web.pdf}.
+\bibitem{yannopoulou} N. Yannopoulou and P. Zimourtopoulos, Total differential errors in one-port network analyzer measurements with application to antenna impedance, \emph{Radioengineering} 16(2) (2007). \url{https://arxiv.org/abs/physics/0703204}.
+\bibitem{zhu} J. Zhu et al., Assessment of measurement uncertainty for S-parameter measurement based on covariance matrix, \emph{Sensors} 24 (2024), 3668. \url{https://doi.org/10.3390/s24113668}.
+\bibitem{metas} VNA Tools---A metrology software supporting the digital traceability chain, \emph{Metrology} 5 (2025), 72. \url{https://doi.org/10.3390/metrology5040072}.
+\bibitem{jcgm} JCGM 101:2008, \emph{Evaluation of measurement data---Supplement 1 to the Guide to the expression of uncertainty in measurement---Propagation of distributions using a Monte Carlo method}. \url{https://doi.org/10.59161/JCGM101-2008}.
+\end{thebibliography}
+\end{document}
