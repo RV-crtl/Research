@@ -1,0 +1,9 @@
+# StateWeave physical processor trial v1
+
+Status: host-tested project; no target compilation or physical measurements yet. Target boards NUCLEO-F401RE (confirm markings) and Teensy 4.0. Both use the same frozen benchmark: 12 filters, 3 synthetic signal families, 8 event positions, 2 precisions, 4 methods, 2304 rows per run. Three runs per board are planned. Compare every replay decision, certification flag, bound and output summary with host reference. Record DWT cycles, actual clock, compiler flags, core/toolchain versions, RAM/flash and firmware ELF. The host build completed 2304 rows, with parser and transport-fixture checks passing. Transport fixture is not hardware evidence.
+
+The downloadable author package `P03_StateWeave_F401_Teensy40_Trial.zip` (105134 bytes, 17 files, SHA-256 `10ee06913506b89adb44938f13e65810bbb2f8dbfa60bff7601c518a8de8cba2`) contains the PlatformIO project, original certificate tables, host reference, serial capture/compare tools and instructions. Complete binary ZIP and source files are not uploaded in this commit.
+
+Use `pio run -e nucleo_f401re -t upload` or `pio run -e teensy40 -t upload` after verifying board markings and backing up existing firmware. Capture using `py tools/capture.py --port COM5 --out results/f401_run1` (replace COM5), then `py tools/compare.py host_reference.csv results/f401_run1.log`. Repeat with distinct output names. No analog wiring needed. Keep raw logs. Do not bypass arithmetic environment checks.
+
+First trial excludes streaming maintenance and audio I/O; offline history cost is separately reported. No real-time or WCET claim. Later stage requires independent streaming baselines, full-bank comparison, real audio, deadline and memory measurements. No submission before evidence supports a distinct contribution.
