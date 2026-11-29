@@ -1,0 +1,4 @@
+PASS: all 23 gap witnesses (15 cases) independently verified by rational full MNA; 1104 response residuals; strict gap membership and shared gain bounds.
+Witness counts: {'in_library': 20, 'gap_drift': 3}
+Case counts: {'in_library': 12, 'gap_drift': 3}
+PASS: all three generating and three compatible original witnesses independently checked (288 residuals).
