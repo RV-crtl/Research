@@ -1,0 +1,7 @@
+{
+  "staticInputChecks": 3600,
+  "staticInputExpected": 3600,
+  "generatedRows": 3300,
+  "exactWitnesses": 26400,
+  "arithmetic": "Integer complex coefficients and integer square-root bounds, authoritative integer radius units 1e-15; no floating arithmetic in acceptance inequalities."
+}
