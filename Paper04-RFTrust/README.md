@@ -30,3 +30,6 @@ Full original ZIPs retained locally by author/available as chat downloads; not u
 
 ## Final editorial review
 [Revision 2 audit and submission decision](EDITORIAL_REV2.md). Stronger constant-response comparison and whole-session capture accounting included. Conditional GO for a Technical Design Note; raw-data deposit and author checks remain.
+
+## Final language revision
+[Revision 3 and reproduced scientific audit](FINAL_REVISION_3.md). Final author-side submission candidate; raw data deposition and author verification pending.
