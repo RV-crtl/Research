@@ -1,6 +1,6 @@
 # RFTrust — Paper 4 (30 November 2026)
 
-Status: prospective adaptive calibration and timing completed; editorial restructuring and technical review completed. Author approval, data availability and journal submission remain outstanding.
+Status: Full research Paper submitted to IOP Measurement Science and Technology (author confirmed 1 December 2026, Australia/Sydney). Editorial decision pending; no acceptance claimed.
 
 ## Physical experiment record
 Two B210s, fixed conducted path with two nominal 30 dB attenuators in series, 920 MHz, 500 kS/s, +62.5 kHz tone. No external standard or absolute calibration claim.
@@ -42,3 +42,6 @@ Full original ZIPs retained locally by author/available as chat downloads; not u
 
 ## Editorially reviewed article
 The article has been reorganised around the measurement problem, conditional transfer model, minimum-row design, experimental methods and prospective results. Detailed earlier comparisons are retained as supplementary evidence; internal acquisition version identifiers are confined to archival provenance. The 95 scorable accepted targets, seven quality-valid timing pairs and two rejected measurements remain unchanged. No public manuscript, dataset release or submission has been performed in this update.
+
+## Journal submission — 1 December 2026
+Author confirms submission of *Tolerance-driven sparse calibration for relative gain transfer in a software-defined radio measurement link* to Measurement Science and Technology as a full Paper. Editorial assessment pending. Manuscript identifier and confirmation email not independently checked. Zenodo dataset and preprint release status awaits public DOI verification. No new experiments planned unless scientifically justified by peer review.
