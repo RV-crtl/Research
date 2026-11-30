@@ -1,0 +1,13 @@
+# StateWeave P03 — editorial revision 3
+
+30 November 2026. Internal AI-assisted editorial review, not independent human review. Conditional GO for author verification and editorial consideration at Journal of Signal Processing Systems. No submission made and no new physical measurements.
+
+Equal-bound retrospective comparison on 120 distinct speech switches: fixed512 68 certified, fixed1024/fixed2048/fullbank/static lookup2048 81 each; adaptive global/coarse/fine512 73/76/77; adaptive coarse/fine2048 81 each. Conventional continuation checks: 544/648/648/648 covered distinct blocks respectively with no observed violations (1e-10 reference diagnostic allowance). Conventional certificates are not on-target timed. Static lookup uses 128 modes x 66 age bins = 8448 packed one-byte decisions (excluding replay buffers/coefficients/optional bound logs), all verified with ascending/descending checks, matches all 120 retrospective speech switch decisions. Static comparator simulated, not timed. Conditional cost model: coarse/fine break-even switching fractions 11.6372%/35.8785%, observed 10.4167%; model assumes invariant measured stratum means, not measured new schedules. Actual aggregate processing overhead +4.13%/+28.10%. No universal adaptive superiority.
+
+Re-ran complete 62,208 speech-record validation and exact-rational table generation with identical audit JSON. Raw counts across three captures total 127,872. Public supplement includes original captures and source projects, new scripts and tables, debug-stripped ELF (all PT_LOAD contents/addresses/sizes/flags identical), selected map and original core build/frame reports. Re-running executable audit on stripped ELF reproduces previous audit except hash. Known private local paths checked recursively; raw Debug remains private. Author to confirm licence, privacy, affiliation, declarations, actual contributions, independent scientific verification and supply genuine photograph. Rev3 PDF 10 pages, 12 references, 6 tables, 3 figures; 214 whitespace-delimited abstract words. LaTeX compile clean. Prior-art coverage expanded but some full texts inaccessible; incremental novelty and untimed static lookup remain material risks.
+
+Author downloads not uploaded in this commit:
+- P03_StateWeave_Manuscript_Rev3.pdf SHA256 dbb3fcef6c4d0bb4121e83aafbe18ae1381276d583e0af28a62d07e60e758b32
+- P03_StateWeave_Manuscript_LaTeX_Rev3.zip SHA256 4705151e99e01a2371c4ba59c9f26f5ae229397b209bd78d0f1dd25477fae83b
+- P03_StateWeave_ESM_1_Rev3.zip SHA256 2bb0a56d65eb76074c3b64e229cbcd618c8727e9258b769ba2fdf96b50940946
+- P03_StateWeave_JSPS_Submission_Rev3.zip SHA256 6b8d985e78bffa6e6d638badb90479a8276db349c776ff51ab4fdfc7ba8b2ee6
