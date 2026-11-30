@@ -1,6 +1,6 @@
 # RFTrust — Paper 4 (30 November 2026)
 
-Status: V6 prospective validation complete at 920 and 2400 MHz; Revision 2 editorial review complete; conditional submission candidate, data deposit and author verification pending. Paper number 4 is distinct from the earlier P04 PiezoWeave project. Revised manuscript prepared; no submission yet.
+Status: V7.1 prospective adaptive validation and timed paired acquisition completed; Revision 5 full Paper submission candidate prepared. Technical GO for author review and release; data deposition, author approval and journal submission remain pending.
 
 ## Physical experiment record
 Two B210s, fixed conducted path with two nominal 30 dB attenuators in series, 920 MHz, 500 kS/s, +62.5 kHz tone. No external standard or absolute calibration claim.
@@ -36,3 +36,6 @@ Full original ZIPs retained locally by author/available as chat downloads; not u
 
 ## Full original research article
 [Revision 4 and exact calibration-row design](FULL_ARTICLE_REV4.md). Full Paper candidate; retrospective optimisation validated; targeted prospective confirmation recommended before final public release. Dataset/preprint release pending.
+
+## Revision 5 — final submission candidate
+[Prospective V7.1 audit](V7_1_PROSPECTIVE_AUDIT.md) and [final common-target analysis and release checklist](REV5_SUBMISSION_READINESS.md). Physical experiment stage closed. 95/95 scorable accepted targets contained, one unscorable; actual quality-valid paired phase-duration reductions 42.7% and 38.5%. No publication or DOI yet.
