@@ -1,6 +1,6 @@
 # RFTrust — Paper 4 (30 November 2026)
 
-Status: V7.1 prospective adaptive validation and timed paired acquisition completed; Revision 5 full Paper submission candidate prepared. Technical GO for author review and release; data deposition, author approval and journal submission remain pending.
+Status: prospective adaptive calibration and timing completed; editorial restructuring and technical review completed. Author approval, data availability and journal submission remain outstanding.
 
 ## Physical experiment record
 Two B210s, fixed conducted path with two nominal 30 dB attenuators in series, 920 MHz, 500 kS/s, +62.5 kHz tone. No external standard or absolute calibration claim.
@@ -39,3 +39,6 @@ Full original ZIPs retained locally by author/available as chat downloads; not u
 
 ## Revision 5 — final submission candidate
 [Prospective V7.1 audit](V7_1_PROSPECTIVE_AUDIT.md) and [final common-target analysis and release checklist](REV5_SUBMISSION_READINESS.md). Physical experiment stage closed. 95/95 scorable accepted targets contained, one unscorable; actual quality-valid paired phase-duration reductions 42.7% and 38.5%. No publication or DOI yet.
+
+## Editorially reviewed article
+The article has been reorganised around the measurement problem, conditional transfer model, minimum-row design, experimental methods and prospective results. Detailed earlier comparisons are retained as supplementary evidence; internal acquisition version identifiers are confined to archival provenance. The 95 scorable accepted targets, seven quality-valid timing pairs and two rejected measurements remain unchanged. No public manuscript, dataset release or submission has been performed in this update.
