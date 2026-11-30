@@ -33,3 +33,6 @@ Full original ZIPs retained locally by author/available as chat downloads; not u
 
 ## Final language revision
 [Revision 3 and reproduced scientific audit](FINAL_REVISION_3.md). Final author-side submission candidate; raw data deposition and author verification pending.
+
+## Full original research article
+[Revision 4 and exact calibration-row design](FULL_ARTICLE_REV4.md). Full Paper candidate; retrospective optimisation validated; targeted prospective confirmation recommended before final public release. Dataset/preprint release pending.
