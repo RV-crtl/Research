@@ -1,6 +1,19 @@
 # Independent electrical engineering research
 
-Unpublished exploratory research; not peer reviewed. All archived numerical results are simulations, not physical measurements. No claim of established novelty or publication readiness is made.
+Independent research programme. The three manuscripts listed below have been submitted (author-reported); none is confirmed accepted. Early project records contain simulations, while later StateWeave and RFTrust records include author-performed physical experiments. Novelty, generalisability and scientific claims remain subject to review.
+
+## Current status — 30 November 2026
+
+| Paper | Project | Status |
+|---|---|---|
+| 1 | P02 RFRef | Submitted — Measurement Science and Technology |
+| 2 | P05 CircuitCert | Submitted — Journal of Electronic Testing |
+| 3 | P03 StateWeave | Submitted — Journal of Signal Processing Systems; physical STM32 measurements |
+| 4 | [RFTrust](Paper04-RFTrust/README.md) | V4 physical experiment complete; V5 frozen validation prepared |
+
+Paper numbering is separate from original project IDs; P04 PiezoWeave remains on hold.
+
+## Historical project stages (retained for provenance)
 
 | Project | Stage | Decision |
 |---|---|---|
