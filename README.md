@@ -9,7 +9,7 @@ Independent research programme. The three manuscripts listed below have been sub
 | 1 | P02 RFRef | Submitted — Measurement Science and Technology |
 | 2 | P05 CircuitCert | Submitted — Journal of Electronic Testing |
 | 3 | P03 StateWeave | Submitted — Journal of Signal Processing Systems; physical STM32 measurements |
-| 4 | [RFTrust](Paper04-RFTrust/README.md) | V4 physical experiment complete; V5 frozen validation prepared |
+| 4 | [RFTrust](Paper04-RFTrust/README.md) | V6 physical validation complete; working manuscript prepared, editorial review pending |
 
 Paper numbering is separate from original project IDs; P04 PiezoWeave remains on hold.
 
