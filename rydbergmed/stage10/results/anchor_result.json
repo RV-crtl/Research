@@ -1,0 +1,28 @@
+{
+  "input_sha256": "c034149921bdb2496274e6ae6182d09a28c1808b4a837b273836ed4f0fd51f62",
+  "lower_anchor_mW": 0.010192325330393714,
+  "upper_anchor_mW": 0.3125646434654037,
+  "anchor_ratio": 30.66666666666632,
+  "lower_anchor_repeats_mW": [
+    0.010192325330393714,
+    0.010192325330393714,
+    0.010192325330393714
+  ],
+  "upper_anchor_repeats_mW": [
+    0.3159620852422016,
+    0.3159620852422016,
+    0.3057697599118079
+  ],
+  "peak_voltage_V": 2.6559999999999997,
+  "peak_counts": 702.5164946343834,
+  "attenuation_min": 0.05,
+  "witness_P_mW": 0.205,
+  "witness_Q_mW": 0.31,
+  "witness_minimax_error": 0.2038834951456311,
+  "supremum_local_gap_bound": 0.21052631578946826,
+  "supremum_power_ratio": 1.533333333333316,
+  "maximum_signal_discrepancy_counts": 3.865352482534945e-12,
+  "maximum_anchor_discrepancy_mW": 0,
+  "attenuation_threshold_to_remove_this_10pct_obstruction": 0.03985507246376857,
+  "note": "Exact mean anchors assumed; arbitrary monotone transformations within the gap, not measured uncertainty or actual physical error."
+}
