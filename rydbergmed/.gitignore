@@ -1,0 +1,8 @@
+data/
+*.fits
+*.npz
+*.npy
+__pycache__/
+.venv/
+STAGE5_EVIDENCE*.zip
+RETURN_TO_CHATGPT.zip
