@@ -1,7 +1,7 @@
 # RydbergMed
 Independent theoretical and computational research on task-dependent Rydberg THz imaging for biomedical tissue characterisation.
 
-Status: Stage 8 — inverse reconstruction, calibration ambiguity and manuscript draft, 2026-12-05. Not submission-ready. No claim of medical diagnostic accuracy or quantum superiority.
+Status: Stage 9 — optimal illumination budget, estimator-independent bounds and revised manuscript, 2026-12-05. Not submission-ready. No claim of medical diagnostic accuracy or quantum superiority.
 
 ## Evidence and reproducibility
 - 2020 Downes et al., Physical Review X 10, 011027: https://doi.org/10.1103/PhysRevX.10.011027 ; dataset https://doi.org/10.15128/r16w924b81j.
@@ -22,6 +22,8 @@ Stage 6: reproduce published sensitivity, fit response and linewidth, measure bi
 Stage 7: independent 2023 Figure 13 reconstruction, empirical branch ambiguity, two-exposure feasibility and leakage-constrained reference correction. See [stage7](stage7/README.md).
 
 Stage 8: matched-budget empirical inverse reconstruction, cross-calibration intersections, conditional biomedical task limits and manuscript working draft. See [stage8](stage8/README.md).
+
+Stage 9: finite-design maximin illumination allocation, dual upper-bound check, Gaussian two-point estimation failure bound and operational candidate-hull evaluation. See [stage9](stage9/README.md).
 
 ## Critical limitations
 Camera datasets are not clinical data. Do not equate sensitivity camera results with high-speed camera performance. Noise covariance uses fixed 200 ms exposures; temporal scaling and native-pixel noise are unverified. Reference subtraction has not been tested on local tissue contrast and can suppress true common signals. Biological variability and fair conventional-system comparison remain outstanding. No original atomic laboratory experiment performed.

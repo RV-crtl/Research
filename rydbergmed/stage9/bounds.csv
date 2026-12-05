@@ -1,0 +1,4 @@
+fold,training_D,dual_upper_D_squared,worst_case_failure_lower_pct,necessary_time_multiplier
+0,1.683808,2.835208,19.9921,3.817065
+1,1.594950,2.543864,21.2588,4.254226
+2,1.607006,2.582468,21.0842,4.190632

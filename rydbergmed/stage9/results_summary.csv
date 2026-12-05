@@ -1,0 +1,5 @@
+design,within10_pct,gross_error_pct,hull_coverage_pct,accepted_pct,accepted_correct,accepted_count
+single_75,29.9537,42.8215,97.7366,0.1543,49,60
+dual_half,60.9542,10.9362,95.0746,11.8621,4338,4612
+triple,68.8915,3.8812,94.9126,8.6471,3097,3362
+robust_lp,72.4691,2.3200,94.7762,5.7253,1981,2226
