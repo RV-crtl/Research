@@ -1,0 +1,5 @@
+# MetaField — R03 status
+
+R02 return verified: ZIP integrity passed, solver v0.37.0 ran the corrected bare baseline. All 181 port samples satisfy |S11| <= 1; peak magnitude 0.896698. Independent reconstruction from raw voltage/current agrees with exported complex reflection within 4.86e-13. The 90 ns versus 100 ns truncation difference is at most 0.001482. The solver stopped at its 100 ns time cap, just short of the requested -60 dB energy-decay threshold (last logged value -59.34 dB). This is a provisional time-domain feasibility pass, not spatial convergence or experimental validation.
+
+R03: slotted and unpatterned control at the original nominal grid, plus bare and slotted cases at a finer grid. New runs use a 150 ns time cap. Batch syntax, orchestration with mock workers, archive integrity and independent R02 port audit tested offline; actual R03 full-wave execution pending. Absolute field normalization and mesh sensitivity remain open. Detailed code and datasets remain private pending IP/authorship clearance.
