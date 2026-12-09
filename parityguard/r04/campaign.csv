@@ -1,0 +1,13 @@
+tag,geometry,change_from_R03_seed
+E01,B01,length=19.8;feed_y=-4
+E02,B01,length=19.8;feed_y=-5.5
+E03,B01,length=20.6;feed_y=-5.5
+E04,U02,feed_y=-4.5
+E05,U02,feed_y=0
+E06,U02,feed_y=4.5
+E07,U02,feed_y=-8.2
+E08,U02,slot_x=7.5
+E09,U02,slot_x=9.5
+E10,U02,slot_width=1.8;slot_step=0.6
+E11,U02,slot_width=0.8;slot_step=1.6
+E12,U02,length=21.6;slot_bottom=-7;slot_top=9

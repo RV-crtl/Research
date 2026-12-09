@@ -1,0 +1,5 @@
+# R04 — targeted geometry and impedance screen
+Prepared 2026-12-09; not simulated. Existing openEMS environment; 12 port-only jobs E01–E12 followed by two coarse-mesh finalists (best patch and best stepped slot). Rank by contiguous raw -10 dB coverage in 3.30–3.80 GHz, then mean reflected power. Record energy termination and preserve failure logs locally. No external matching element is modelled. Finalist fields at band anchors and the global minimum; no mesh convergence is implied.
+Baseline parameters for U02: h=3.048, W=32, L=20.6, feed_y=-2.5, slot_x=8.5, slot_bottom=-6.5, slot_top=8.5, slot_width=1.2, slot_step=1.2 (mm). All other parameters inherited from R03. See campaign.csv. E01–E03 use B01, a conventional control; E04–E12 use U02.
+All 12 geometries validated; Python compilation, mock ranking, completion/resume and packaging checks passed. Native R04 execution pending.
+Local package: ParityGuard_R04.zip; SHA-256 cb47e0f62519b251a5170dc6e9acc0bf4234c907bb12c8375c870eb3cd98d94a. Full source and binary archive not uploaded here.
