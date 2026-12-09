@@ -1,0 +1,13 @@
+tag,family,scale,variation
+G01,U02,1.03,scaled E07
+G02,U02,1.05,scaled E07
+G03,U02,1.07,scaled E07
+G04,U02,1.05,feed_y=-8.2
+G05,U02,1.05,feed_y=-9.2
+G06,U02,1.05,step_fraction=0.30
+G07,U02,1.05,step_fraction=0.70
+G08,U02,1.05,slot_width=0.9;slot_step=1.6
+G09,U01,1.05,slot_width=1.26;slot_step=0
+G10,U01,1.05,slot_width=1.8;slot_step=0
+G11,U01,1.05,slot_width=2.4;slot_step=0
+G12,B01,,width=32;length=20;feed_y=-5.5
